@@ -1,4 +1,5 @@
 # Revisao atividade 6 via web
+# Revisao PR atividade 7
 num1 = int(input("Introduz um número: "))
 num2 = int(input("Introduz outro número: "))
 
